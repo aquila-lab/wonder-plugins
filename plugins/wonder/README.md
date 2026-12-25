@@ -67,6 +67,6 @@ See: [Wonder Privacy Policy](https://wonder.design/privacy-policy)
 
 ## Support
 
-- Documentation: [wonderdesign.featurebase.app/en/help/articles/5547236-get-started-with-wonder-mcp](https://wonderdesign.featurebase.app/en/help/articles/5547236-get-started-with-wonder-mcp)
+- Documentation: [wonder.design/docs/wonder-mcp](https://wonder.design/docs/wonder-mcp)
 - Help center: [wonder.design/docs/support](https://wonder.design/docs/support)
 - For issues or questions: [team@wonder.so](mailto:team@wonder.so)
